@@ -1,0 +1,100 @@
+:root {
+    --color-primario: rgb(78, 132, 110);
+    --color-secundario: rgb(29, 34, 25);
+    --color-terceario  : rgba(0, 0, 0, 0.631);
+}
+
+body {
+    text-align: center;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+h1 {
+    user-select: none;
+    background-color: var(--color-secundario);
+    color: whitesmoke;
+    font-size: 3.7em;
+}
+
+.encabezado {
+    display: flex;
+    font-size: 5.3em;
+    background-color: var(--color-secundario); 
+    box-shadow: 5px 5px 6px black;
+    display: flex;
+    justify-content: center;
+}
+.encabezado div {
+color: rgba(245, 245, 245, 0.494);
+}
+.encabezado div:nth-child(1){
+    color: whitesmoke;
+}
+.encabezado div:nth-child(4){
+    color: rgba(0, 0, 0, 0.282);
+    text-shadow: 1px 1px 1px whitesmoke;
+}
+
+nav {
+    height: 25rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2em;
+    color: var(--color-terceario);
+}
+
+
+.barra {
+    display: flex;
+    background-color: var(--color-secundario);
+    box-shadow: 5px 5px 6px black;
+
+}
+.barra h1 {
+    min-width: 90%;
+    margin: 10px 0 10px 0;
+}
+.barra form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.barra button {
+    min-width: 6rem;
+    height: 50%;
+    border-radius: 5px;
+    color: var(--color-primario);
+    background-color: var(--color-secundario);
+    border: solid 2px var(--color-primario);
+    cursor: pointer;
+}
+.barra_btm:hover{
+    border: solid 2px whitesmoke;
+    color: whitesmoke;
+}
+
+.form {
+    height: 25rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.form input {
+    width: 15rem;
+    border-radius: 15px;
+    color: var(--color-terceario);
+    padding: 4px;
+}
+form .form_btm {
+    color: whitesmoke;
+    background-color: rgb(244, 157, 50);
+    border-radius: 10px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.barra_btm:active, .form_btm:active{
+    transform: scale(0.94);
+}
+

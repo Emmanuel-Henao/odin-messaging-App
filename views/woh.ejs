@@ -1,0 +1,51 @@
+<!-- Mi App woh(woh.ejs) -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/styleWoh.css">
+    <title>WOH!</title>
+</head>
+<body onload="elementosAlCargar()">
+<img src="/img/fondoDeWoh!.png" alt="fondo" id="fondo">
+    <header>
+    <div class="parrafoWoh">
+    <h1>Vienvenido <%= user.nombre %></h1>
+    <form action="/logout" method="get">
+        <button type="submit"><strong>Cerrar Sesion</strong></button>
+    </form>
+    </div >
+        <img src="<%= user.avatar ? user.avatar: '/img/avatar_predeterminado.avif' %>" onclick='enlace_editar()' alt="" class="logo">
+    </header>
+    <br>
+    <main>
+        <div class="content">
+        <div class="barra_usuario">
+            <div class="content_usuarios">
+                <div class="Usuarios">
+                <h3 class="parrafo_usuario">Usuarios</h3>
+            </div>
+            </div> 
+            <div class="content_btm" onclick="mostrarBarra()">
+                <div class="btm_barra"><strong>||</strong></div>
+            </div>           
+        </div>            
+        <div class="content_mensajes">  
+            <div class="mensaje">
+                <div class="salida"></div>
+                <div class="entrada">
+                    <form action="/woh" method="POST">
+                    <input type="text" name="contenido" placeholder="Comentario" autocomplete="off" required>    
+                    <button type="submit"><img src="/img/check-outline.svg" alt=""></button>                        
+                    </form>
+                </div>
+            </div>     
+        </div>
+        </div>            
+        </div>
+    </main>
+    </form>
+    <script src="/script.js"></script>
+</body>
+</html>

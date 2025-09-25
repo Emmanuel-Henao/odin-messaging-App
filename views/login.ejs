@@ -1,0 +1,28 @@
+<!-- Mi App woh(login.ejs) -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style.css">
+    <title>login</title>
+</head>
+<body>
+    <% if(mensaje && mensaje.length > 0){ %>
+        <script>
+            alert('<%= mensaje[0] %>')
+        </script>
+        <% } %>
+    <div class="barra">
+        <h1>Ingresa Tu Usuario!</h1>
+        <form action="/" method="get">
+            <button class="barra_btm">INICIO</button>
+        </form>
+    </div>
+    <form action="/login" method="POST" class="form">
+        <input type="text" name="nombre" placeholder="Nombre" required>
+        <input type="password" name="password" placeholder="Contraseña" required>
+        <button type="submit" class="form_btm">Ingresar</button>
+    </form>
+</body>
+</html>

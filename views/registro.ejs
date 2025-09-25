@@ -1,0 +1,23 @@
+<!-- Mi App woh(registro.ejs) -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style.css">
+    <title>Registrate Aca!</title>
+</head>
+<body>
+    <div class="barra">
+        <h1>REGISTRO</h1>
+        <form action="/" method="get">
+            <button class="barra_btm">INICIO</button>
+        </form>
+    </div>
+    <form action="/registro" method="POST" class="form">
+        <input type="text" name="nombre" placeholder="Nombre" required>
+        <input type="password" name="password" placeholder="Contraseña" required>
+        <button type="submit" class="form_btm">Registrarse</button>
+    </form>
+</body>
+</html>

@@ -1,0 +1,218 @@
+:root {
+    --color-primario   : rgb(78, 132, 110);
+    --color-secundarios: rgb(29, 34, 25);
+    --color-fondo      : whitesmoke;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: black;
+}
+
+header {
+    display: flex;
+    position: relative;
+    margin: 20px 0 20px 0;
+} 
+
+#fondo {
+    position: absolute;
+    width: 74.5rem;
+    height: 40rem;
+}
+
+.parrafoWoh {
+    border: solid 1px grey;
+    color: var(--color-secundarios);
+    background: var(--color-primario);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-width: 60rem;
+    box-shadow: 2px 2px 5px rgb(0, 0, 0);
+}
+.parrafoWoh h1{
+    height: 100%;
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3.8em;
+    margin: 1px;
+}
+.parrafoWoh form {
+    padding: 0 10px 0 0 ;
+}
+.parrafoWoh button {
+    font-size: 1.1rem;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    border: none;
+    background: transparent;
+    color: whitesmoke;
+    cursor: pointer;
+}
+.parrafoWoh button:hover {
+    text-shadow: 0px 0px 0px white;
+    transform: scale(1.10);
+}
+header img {
+    width: 5rem;
+    height: 5rem;
+    border-radius: 15px;
+    margin: 0 0 0 10px;
+    cursor: pointer;
+}
+header img:hover {
+    transform: scale(1.05);
+}
+header img:active {
+    transform: scale(0.98);
+}
+
+.content {
+    display: flex;
+    width: 74.5rem;
+    justify-content: space-between;
+}
+
+.barra_usuario {
+    border: solid 1px grey;
+    background-color: var(--color-fondo);
+    height: 30rem;
+    display: flex;
+    box-shadow: 2px 2px 5px rgb(0, 0, 0);
+    position: relative;
+}
+
+.content_usuarios {
+    width: 95%;
+    height: 100%;
+}
+
+.parrafo_usuario {
+    text-align: center;
+    color: var(--color-primario);
+}
+
+.content_btm {
+    width: 5%;
+    height: 100%;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+.btm_barra {
+padding: 2px;
+user-select: none;
+color: var(--color-primario);
+}
+
+.Usuarios {
+    display: none;
+    overflow-y: auto;
+    scrollbar-width: thin;
+}
+
+.Usuarios div {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 11.9rem;
+    color: var(--color-secundarios);
+}
+.Usuarios div:hover {
+    padding: 3px 0 3px 0;
+    border: solid 1px rgba(128, 128, 128, 0.191);
+    background: rgba(0, 0, 0, 0.098);
+}
+
+.Usuarios img {
+    margin: 0 0 0 10px;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%;
+}
+
+.content_mensajes {
+    min-width: 60rem;
+    height: 30rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.mensaje {
+    width: 49rem;
+    height: 25rem;
+    box-shadow: 2px 2px 5px rgb(0, 0, 0);
+    background: rgba(0, 0, 0, 0.785);
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: solid 1px rgba(15, 15, 15, 0.886);
+    padding: 20px;
+}
+
+.salida {
+    width: 100%;
+    height: 90%;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    scrollbar-width: thin;
+}
+div .campo_salida {
+    padding: 5px;
+    margin: 10px;
+    max-width: 30rem;
+    border: solid 2px black;
+    border-radius: 15px;
+    box-shadow: 2px 2px 5px black;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    background: whitesmoke;
+}
+.salida p {
+    padding: 5px;
+    color: var(--color-secundarios);
+}
+.campo_usuario {
+    display: flex;
+    justify-content: end;
+    color: var(--color-primario);
+}
+
+
+.entrada {
+    position: relative;
+    background-color: transparent;
+    display: flex;
+    justify-content: center;
+    margin: 5px;
+}
+.entrada input {
+    width: 30rem;
+    border-radius: 15px;
+    border: solid 2px var(--color-primario);
+    color: var(--color-primario);
+    padding: 2px 2px 2px 2px;
+}
+.entrada button {
+    border: none;
+    background: transparent;
+}
+
+.entrada img {
+    width: 1rem;
+    height: 1rem;
+    filter: invert(40%) sepia(50%)
+    saturate(500%) hue-rotate(200deg);
+}
+.entrada button:hover {
+    transform: scale(1.03);
+}
+.entrada button:active {
+    transform: scale(0.92);
+}
